@@ -1,0 +1,85 @@
+### Hi, I'm Edward 👋
+
+#### Senior Front-End UI Developer | Angular & Enterprise UI Engineering
+
+I'm a London-based **Senior Front-End UI Developer and Independent Freelance Contractor**, also known professionally as **BigTechRicchie**, **with 12+ years of experience** designing, developing, and modernising large-scale enterprise web applications.
+
+I specialise in **Angular, TypeScript, frontend architecture, and complex data-driven user interfaces**, with a proven track record of contributing to the successful delivery of major digital projects for **leading financial institutions, government bodies, and professional services organisations**.
+
+My expertise includes building **high-fidelity, responsive, and accessible user interfaces** using modern CSS3, semantic HTML5, and framework-native technologies.
+
+My engineering approach prioritises **security, accessibility, performance, maintainability, and software supply-chain integrity**, supported by clean architecture, minimal dependencies, and disciplined development practices.
+
+#### What I Do
+
+- **Enterprise Angular Development** - Design and develop scalable business applications, dashboards, internal portals, and complex user interfaces.
+- **Angular Modernisation** - Upgrade legacy Angular applications, improve component architecture, and reduce unnecessary technical complexity.
+- **Data Grids & Table Engineering** - Build custom Angular tables with sorting, filtering, pagination, and data-intensive functionality. Assess opportunities to replace unnecessary AG Grid Enterprise dependencies.
+- **UX & UI Engineering** - Translate product requirements and design specifications into responsive, accessible, high-fidelity interfaces using semantic HTML5 and modern CSS3.
+- **Frontend Architecture & Security** - Establish maintainable application structures, clear API boundaries, secure development practices, and disciplined dependency management.
+- **Testing & Quality Engineering** - Develop reliable frontend applications using unit, integration, and end-to-end testing.
+
+#### Core Technologies
+
+**Frontend:** Angular, AngularJS, SolidJS, TypeScript, JavaScript, RxJS, NgRx, Signals, Angular Material
+
+**UI & Styling:** Semantic HTML5, modern CSS3, Sass, CSS Grid, Flexbox, BEM, responsive design, accessibility, ARIA, WCAG
+
+**Data & Visualisation:** AG Grid, D3.js, Highcharts, enterprise dashboards, complex data tables
+
+**Backend & APIs:** Go, Node.js, REST APIs, PostgreSQL, SQLite, MongoDB
+
+**Testing:** Vitest, Jest, Cypress, Playwright, Jasmine
+
+**Engineering & Tooling:** Git, GitHub Actions, CI/CD, pnpm, Nx, Docker, static analysis, software supply-chain security
+
+#### Professional Experience
+
+As a freelance contractor, I have contributed to the successful delivery and modernisation of enterprise applications across several sectors:
+
+- **Banking & Financial Services** - Online banking platforms, internal enterprise portals, complex data-driven interfaces, and reusable UI components, including custom Angular tables designed to reduce unnecessary third-party grid dependencies.
+- **Government & Public Sector** - Accessible digital services, enterprise application development, and Angular modernisation for government organisations.
+- **Professional Services** - Internal business applications, responsive intranet systems, frontend architecture, and enterprise UI development.
+
+My responsibilities have covered the software development lifecycle, including technical prototyping, architecture, implementation, testing, deployment, maintenance, code reviews, and mentoring junior developers.
+
+#### Engineering Principles
+
+I approach software development with a focus on:
+
+- Security by design
+- Minimal, justified third-party dependencies
+- Framework-native architecture
+- Clean, readable, maintainable code
+- Semantic HTML5 and modern native CSS
+- Accessibility and responsive design
+- Automated testing and reproducible verification
+- Software supply-chain security
+- Incremental development and disciplined code review
+
+#### Open-Source Contributions
+
+Contributions to open-source projects through software supply-chain research, dependency analysis, source-code review, bug reports and security enhancement proposals.
+
+| Project | Contribution |
+| --- | --- |
+| **Yarn** | [#7373 — Implicit native-build dependency injection](https://github.com/yarnpkg/berry/issues/7373): Investigation of resolver behaviour, implicit `node-gyp` dependencies and downstream security audit failures. |
+| **Yarn** | [PR #7369 — TAR v8 migration](https://github.com/yarnpkg/berry/pull/7369): Review comments on incomplete archive handling, strict validation and transitive dependency security. |
+| **npm** | [#8714 — Native-build metadata consistency](https://github.com/npm/cli/issues/8714#issuecomment-7446967078): Source-code investigation and proposed archive-aware metadata generation, including defensive programming and regression coverage. |
+| **fsevents** | [PR #407 — Native-build dependency metadata](https://github.com/fsevents/fsevents/pull/407#issuecomment-7418811340): Downstream dependency-resolution findings and security audit implications. |
+| **pnpm** | [Discussion #18786 — Enforced machine-level toolchain download restrictions](https://github.com/orgs/pnpm/discussions/18786): Security enhancement proposal supporting explicit toolchain approval and zero-trust development practices. |
+| **SolidJS** | [#531 — Babel-free installation with the native compiler](https://github.com/solidjs/solid-vite-plugin/issues/531): Feature request addressed through [PR #532](https://github.com/solidjs/solid-vite-plugin/pull/532), reducing unnecessary dependencies for native-only projects. |
+
+#### Freelance & Consulting
+
+Available for selected freelance, contract, and consulting engagements involving:
+
+- Angular application development and modernisation
+- Enterprise dashboards and administrative portals
+- Custom Angular Material tables and AG Grid migration
+- Frontend UI architecture and component development
+- Complex business interfaces and REST API integration
+- Responsive UI development using modern CSS and semantic HTML
+- Accessibility, performance, and maintainability improvements
+
+For professional enquiries and collaboration opportunities, please connect with me on [LinkedIn](https://www.linkedin.com/in/edwardthedev).

@@ -57,6 +57,13 @@ I approach software development with a focus on:
 - Software supply-chain security
 - Incremental development and disciplined code review
 
+#### Open-Source Contributions
+
+I investigate frontend tooling and dependency-management issues and share reproducible findings with upstream maintainers.
+
+- **[Yarn — Implicit `node-gyp` dependency injection from `fsevents` lifecycle metadata](https://github.com/yarnpkg/berry/issues/7373)** — Reported and reproduced a dependency-resolution issue affecting transitive `tar` security audits; traced the behaviour to registry metadata and Yarn's npm resolver.
+- **[SolidJS Vite Plugin — Babel-free installation with the native compiler](https://github.com/solidjs/solid-vite-plugin/issues/531)** — Raised a feature request exploring native compiler support and reducing Babel-related installation dependencies.
+
 #### Freelance & Consulting
 
 Available for selected freelance, contract, and consulting engagements involving:

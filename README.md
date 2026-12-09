@@ -59,10 +59,16 @@ I approach software development with a focus on:
 
 #### Open-Source Contributions
 
-I investigate frontend tooling and dependency-management issues and share reproducible findings with upstream maintainers.
+Contributions to open-source projects through software supply-chain research, dependency analysis, source-code review, bug reports and security enhancement proposals.
 
-- **[Yarn — Implicit `node-gyp` dependency injection from `fsevents` lifecycle metadata](https://github.com/yarnpkg/berry/issues/7373)** — Reported and reproduced a dependency-resolution issue affecting transitive `tar` security audits; traced the behaviour to registry metadata and Yarn's npm resolver.
-- **[SolidJS Vite Plugin — Babel-free installation with the native compiler](https://github.com/solidjs/solid-vite-plugin/issues/531)** — Raised a feature request exploring native compiler support and reducing Babel-related installation dependencies.
+| Project | Contribution |
+| --- | --- |
+| **Yarn** | [#7373 — Implicit native-build dependency injection](https://github.com/yarnpkg/berry/issues/7373): Investigation of resolver behaviour, implicit `node-gyp` dependencies and downstream security audit failures. |
+| **Yarn** | [PR #7369 — TAR v8 migration](https://github.com/yarnpkg/berry/pull/7369): Review comments on incomplete archive handling, strict validation and transitive dependency security. |
+| **npm** | [#8714 — Native-build metadata consistency](https://github.com/npm/cli/issues/8714#issuecomment-7446967078): Source-code investigation and proposed archive-aware metadata generation, including defensive programming and regression coverage. |
+| **fsevents** | [PR #407 — Native-build dependency metadata](https://github.com/fsevents/fsevents/pull/407#issuecomment-7418811340): Downstream dependency-resolution findings and security audit implications. |
+| **pnpm** | [Discussion #18786 — Enforced machine-level toolchain download restrictions](https://github.com/orgs/pnpm/discussions/18786): Security enhancement proposal supporting explicit toolchain approval and zero-trust development practices. |
+| **SolidJS** | [#531 — Babel-free installation with the native compiler](https://github.com/solidjs/solid-vite-plugin/issues/531): Feature request addressed through [PR #532](https://github.com/solidjs/solid-vite-plugin/pull/532), reducing unnecessary dependencies for native-only projects. |
 
 #### Freelance & Consulting
 

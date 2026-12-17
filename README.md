@@ -57,6 +57,14 @@ I approach software development with a focus on:
 - Software supply-chain security
 - Incremental development and disciplined code review
 
+#### Responsible Use of AI
+
+I use AI-assisted engineering tools, primarily ChatGPT, to improve productivity, accelerate research and support software development, code reviews and technical documentation.
+
+I define the objectives, direct the research and guide investigations, identifying areas that require particular attention based on my engineering experience and professional judgement.
+
+I personally review, refine and approve all AI-assisted work before publication or submission, including code, research findings and GitHub comments. I retain full responsibility for my engineering decisions and contributions.
+
 #### Open-Source Contributions
 
 Contributions to open-source projects through software supply-chain research, dependency analysis, source-code review, bug reports and security enhancement proposals.

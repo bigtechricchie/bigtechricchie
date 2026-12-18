@@ -71,8 +71,8 @@ Contributions to open-source projects through software supply-chain research, de
 
 | Project | Contribution |
 | --- | --- |
-| **Angular** | [#72536 — Simplifying Zone.js releases](https://github.com/angular/angular/issues/72536) — Proposed replacing Gulp with existing release tooling and reviewed the change. [JeanMeche’s implementation](https://github.com/angular/angular/pull/72538) removed 122 workspace lockfile snapshots, including 11 deprecated package versions. |
-| **Angular** | [#72570 — Reviewing Zone.js dependencies](https://github.com/angular/angular/issues/72570) — Traced three unused development dependencies and predicted a reduction of four workspace snapshots. [JeanMeche’s implementation](https://github.com/angular/angular/pull/72571) confirmed the estimate. |
+| **Angular** | [#72536 — Simplifying Zone.js releases](https://github.com/angular/angular/issues/72536) — Proposed using the existing TypeScript release script to generate the Zone.js changelog so the project could drop Gulp and its deprecated plugin. |
+| **Angular** | [#72570 — Reviewing Zone.js dependencies](https://github.com/angular/angular/issues/72570) — Traced three development dependencies through the repository’s history and proposed removing them to reduce unnecessary maintenance. |
 | **Yarn** | [#7373 — Implicit native-build dependency injection](https://github.com/yarnpkg/berry/issues/7373): Investigation of resolver behaviour, implicit `node-gyp` dependencies and downstream security audit failures. |
 | **Yarn** | [PR #7369 — TAR v8 migration](https://github.com/yarnpkg/berry/pull/7369): Review comments on incomplete archive handling, strict validation and transitive dependency security. |
 | **npm** | [#8714 — Native-build metadata consistency](https://github.com/npm/cli/issues/8714#issuecomment-7446967078): Source-code investigation and proposed archive-aware metadata generation, including defensive programming and regression coverage. |

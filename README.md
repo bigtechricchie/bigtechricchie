@@ -38,16 +38,24 @@ As a freelance contractor, I have contributed to the successful delivery and mod
 
 My responsibilities have covered the software development lifecycle, including technical prototyping, architecture, implementation, testing, deployment, maintenance, code reviews, and mentoring junior developers.
 
-#### Security & Engineering Principles
+#### Engineering Principles
 
-- Build accessible, responsive interfaces with semantic HTML and native CSS.
-- Prefer built-in framework features and review direct and transitive dependencies before introducing new packages.
-- Check downloaded tools against published checksums and verify release signatures where available.
-- Pin tool versions and use lockfiles to make dependency installation reproducible.
-- Run automated tests and dependency checks in CI/CD.
-- Keep changes small and review code for security, clarity and maintainability.
+I approach software development with a focus on:
 
-I’m evaluating Hyper-V and Windows Sandbox as ways to test development tools in isolated Windows environments.
+- Security by design
+- Minimal, justified third-party dependencies
+- Framework-native architecture
+- Clean, readable, maintainable code
+- Semantic HTML5 and modern native CSS
+- Accessibility and responsive design
+- Automated testing and reproducible verification
+- Software supply-chain security
+- Direct and transitive dependency analysis
+- Toolchain verification using checksums and release signatures
+- Version pinning, lockfiles and automated CI/CD checks
+- Incremental development and disciplined code review
+
+I’m evaluating Hyper-V and Windows Sandbox for isolated development and testing.
 
 #### Responsible Use of AI
 

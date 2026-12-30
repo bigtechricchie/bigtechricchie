@@ -54,8 +54,7 @@ I approach software development with a focus on:
 - Toolchain verification using checksums and release signatures
 - Version pinning, lockfiles and automated CI/CD checks
 - Incremental development and disciplined code review
-
-I’m evaluating Hyper-V and Windows Sandbox for isolated development and testing.
+- Hyper-V and Windows Sandbox for isolated development and testing.
 
 #### Responsible Use of AI
 
